@@ -1,16 +1,131 @@
+---
+description: Les mots essentiels du roleplay.
+icon: book
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  outline:
+    visible: true
+  pagination:
+    visible: true
+---
+
 # Lexique RP
 
-| Terme | Signification |
-| --- | --- |
-| RP | Roleplay : incarner un personnage dans un univers fictif. |
-| HRP | Hors roleplay : ce qui concerne le joueur plutôt que son personnage. |
-| IC / OOC | In character / out of character : en personnage / hors personnage. |
-| Metagaming | Utiliser en RP des informations obtenues hors RP. |
-| Powergaming | Forcer des actions ou exploiter des possibilités irréalistes selon le cadre RP. |
-| Fear RP | Jouer la peur et l'instinct de survie de manière crédible. |
-| Pain RP | Prendre en compte la douleur et les blessures du personnage. |
-| RDM | Attaquer ou tuer sans justification RP suffisante. |
-| VDM | Utiliser un véhicule pour attaquer sans justification RP suffisante. |
-| Combat log | Quitter volontairement une scène pour éviter ses conséquences. |
+## Bases du jeu
 
-Ces définitions sont des repères généraux ; leur application précise dépend du règlement validé de Stryde RP.
+<details>
+<summary>RP / HRP</summary>
+
+Jouer son personnage / ce qui relève du joueur hors personnage.
+
+</details>
+
+<details>
+<summary>IC / OOC</summary>
+
+En personnage / hors personnage.
+
+</details>
+
+## Cohérence des scènes
+
+<details>
+<summary>Metagaming</summary>
+
+Utiliser en RP une information obtenue hors RP. Exemple : rejoindre un lieu grâce à un message Discord non connu du personnage.
+
+</details>
+
+<details>
+<summary>Powergaming</summary>
+
+Forcer le résultat d'une action ou exploiter des possibilités irréalistes.
+
+</details>
+
+<details>
+<summary>Mass RP</summary>
+
+Tenir compte de la population et de l'environnement fictifs, même sans joueurs visibles.
+
+</details>
+
+<details>
+<summary>Fear RP</summary>
+
+Prendre en compte la peur et l'instinct de survie du personnage.
+
+</details>
+
+<details>
+<summary>Pain RP</summary>
+
+Jouer les blessures et la douleur de façon crédible.
+
+</details>
+
+<details>
+<summary>Fair-play</summary>
+
+Permettre aux autres de participer et accepter que la scène ne se déroule pas toujours à son avantage.
+
+</details>
+
+## Conflits et abus
+
+<details>
+<summary>RDM / Freekill</summary>
+
+Attaquer ou tuer sans justification RP suffisante.
+
+</details>
+
+<details>
+<summary>VDM / Carkill</summary>
+
+Utiliser un véhicule pour attaquer sans justification RP suffisante.
+
+</details>
+
+<details>
+<summary>Combat log</summary>
+
+Quitter volontairement une scène pour en éviter les conséquences.
+
+</details>
+
+<details>
+<summary>Use bug</summary>
+
+Exploiter volontairement une anomalie du jeu.
+
+</details>
+
+<details>
+<summary>Streamhack</summary>
+
+Exploiter une diffusion ou une rediffusion pour obtenir des informations RP.
+
+</details>
+
+<details>
+<summary>Copbait / Gangbait</summary>
+
+Provoquer artificiellement des policiers ou un groupe pour déclencher une scène.
+
+</details>
+
+<details>
+<summary>Win RP</summary>
+
+Chercher à tout prix à gagner au détriment de la cohérence ou du plaisir des autres.
+
+</details>
+
+{% hint style="info" %}
+Ces définitions constituent des repères généraux. Leur application précise dépend du règlement validé de Stryde RP.
+{% endhint %}
