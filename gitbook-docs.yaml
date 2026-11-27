@@ -2,82 +2,11 @@ $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: Stryde RP
   structure:
-    - type: section
-      key: section-informations
-      title: Informations générales
-      path: informations
+    - type: space
+      key: space-informations
+      title: Stryde RP
+      path: wiki
       default: true
-      children:
-        - type: space
-          key: space-informations
-          title: Informations générales
-          path: informations-generales
-          default: true
-          content:
-            directory: ./informations
-            language: fr
-    - type: section
-      key: section-reglements
-      title: Règlements
-      path: reglements
-      children:
-        - type: space
-          key: space-reglements
-          title: Règlements
-          path: reglement
-          default: true
-          content:
-            directory: ./reglements
-            language: fr
-    - type: section
-      key: section-guides
-      title: Guide du joueur
-      path: guides
-      children:
-        - type: space
-          key: space-guides
-          title: Guide du joueur
-          path: guide-du-joueur
-          default: true
-          content:
-            directory: ./guides
-            language: fr
-    - type: section
-      key: section-metiers
-      title: Métiers et entreprises
-      path: metiers
-      children:
-        - type: space
-          key: space-metiers
-          title: Métiers et entreprises
-          path: metiers-et-entreprises
-          default: true
-          content:
-            directory: ./metiers
-            language: fr
-    - type: section
-      key: section-activites
-      title: Activités et gameplay
-      path: activites
-      children:
-        - type: space
-          key: space-activites
-          title: Activités et gameplay
-          path: activites-et-gameplay
-          default: true
-          content:
-            directory: ./activites
-            language: fr
-    - type: section
-      key: section-assistance
-      title: Assistance
-      path: assistance
-      children:
-        - type: space
-          key: space-assistance
-          title: Assistance
-          path: support
-          default: true
-          content:
-            directory: ./assistance
-            language: fr
+      content:
+        directory: ./
+        language: fr

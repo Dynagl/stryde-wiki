@@ -1,12 +1,22 @@
-# Règlement Roleplay
+---
+description: Les notions essentielles pour construire des scènes cohérentes.
+---
 
-## Projet de règlement — à valider
-L'objectif est de favoriser des scènes cohérentes, crédibles et ouvertes à l'interaction.
+# Les fondamentaux du RP
 
-### Principes proposés
-- Ne pas utiliser d'informations obtenues hors RP pour orienter son personnage.
-- Ne pas imposer arbitrairement une action ou son résultat à un autre joueur.
-- Tenir compte de la peur, des blessures et des risques auxquels le personnage est confronté.
-- Ne pas interrompre volontairement une scène pour échapper à ses conséquences.
+{% hint style="warning" %}
+Projet de règlement à valider par l'équipe.
+{% endhint %}
 
-Les exceptions, règles de confrontation et modalités de fin de scène restent à définir. Consulte le [lexique](lexique.md) pour comprendre ces notions.
+| Principe | Ce qu'il signifie |
+| --- | --- |
+| Metagaming | Ne pas utiliser en RP des informations obtenues hors RP. |
+| Powergaming | Ne pas imposer arbitrairement une action ou son résultat à un autre joueur. |
+| Fear et Pain RP | Tenir compte de la peur, des blessures et des risques du personnage. |
+| Combat log | Ne pas interrompre volontairement une scène pour échapper à ses conséquences. |
+
+Les exceptions, règles de confrontation et modalités de fin de scène restent à définir.
+
+{% hint style="info" %}
+Retrouvez les définitions complètes dans le [lexique RP](lexique.md).
+{% endhint %}

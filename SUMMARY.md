@@ -2,19 +2,19 @@
 
 * [Accueil](README.md)
 
-## Informations générales
+## Bien commencer
 
 * [Présentation du serveur](informations/presentation.md)
 * [Nous rejoindre](informations/nous-rejoindre.md)
 * [Premiers pas](informations/premiers-pas.md)
+* [Lexique RP](reglements/lexique.md)
 
 ## Règlements
 
 * [Règlement général](reglements/general.md)
-* [Règlement Roleplay](reglements/roleplay.md)
+  * [Les fondamentaux du RP](reglements/roleplay.md)
 * [Règlement légal](reglements/legal.md)
 * [Règlement illégal](reglements/illegal.md)
-* [Lexique RP](reglements/lexique.md)
 
 ## Guide du joueur
 
@@ -25,7 +25,7 @@
 * [Logements et propriétés](guides/logements.md)
 * [Économie](guides/economie.md)
 
-## Métiers et entreprises
+## Métiers
 
 * [Découvrir les métiers](metiers/README.md)
 * [Police](metiers/police.md)
@@ -36,14 +36,14 @@
 * [Restauration](metiers/restauration.md)
 * [Concessionnaire](metiers/concessionnaire.md)
 
-## Activités et gameplay
+## Activités
 
 * [Pêche](activites/peche.md)
 * [Fabrication](activites/fabrication.md)
 * [Activités légales](activites/legal.md)
 * [Organisations](activites/organisations.md)
 
-## Assistance
+## Aide et assistance
 
 * [Questions fréquentes](assistance/faq.md)
 * [Support technique](assistance/technique.md)
