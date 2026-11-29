@@ -1,31 +1,19 @@
 ---
-description: Les repères essentiels avant de rejoindre la ville.
 icon: compass
-layout:
-  width: default
-  title:
-    visible: true
-  description:
-    visible: false
-  outline:
-    visible: true
-  pagination:
-    visible: true
 ---
 
-# Bien débuter
+# Débuter en tant que nouveau joueur
 
-![PREMIERS PAS](../.gitbook/assets/v3-arrivee.svg)
+<table data-card-size="large" data-view="cards" data-full-width="true"><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="debuter/essentiels.md">Acheter les essentiels</a></td></tr><tr><td><a href="../guides/commandes.md">Touches en jeu</a></td></tr><tr><td><a href="debuter/hud.md">Modifier son HUD</a></td></tr><tr><td><a href="debuter/identite.md">Carte d’identité</a></td></tr><tr><td><a href="debuter/permis.md">Permis de conduire</a></td></tr><tr><td><a href="debuter/touches.md">Personnalisation des touches</a></td></tr><tr><td><a href="debuter/emploi.md">Trouver un emploi</a></td></tr><tr><td><a href="debuter/report.md">Faire un report en jeu</a></td></tr><tr><td><a href="debuter/fps.md">Problèmes de FPS</a></td></tr></tbody></table>
 
-<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h4><i class="fa-map">:map:</i></h4></td><td><h4>Présentation</h4></td><td><a href="presentation.md">Présentation</a></td></tr><tr><td><h4><i class="fa-right-to-bracket">:right-to-bracket:</i></h4></td><td><h4>Nous rejoindre</h4></td><td><a href="nous-rejoindre.md">Nous rejoindre</a></td></tr><tr><td><h4><i class="fa-book">:book:</i></h4></td><td><h4>Lexique RP</h4></td><td><a href="../reglements/lexique.md">Lexique RP</a></td></tr><tr><td><h4><i class="fa-user">:user:</i></h4></td><td><h4>Créer son personnage</h4></td><td><a href="../guides/personnage.md">Créer son personnage</a></td></tr><tr><td><h4><i class="fa-keyboard">:keyboard:</i></h4></td><td><h4>Touches et commandes</h4></td><td><a href="../guides/commandes.md">Touches et commandes</a></td></tr><tr><td><h4><i class="fa-briefcase">:briefcase:</i></h4></td><td><h4>Trouver un métier</h4></td><td><a href="../metiers/README.md">Trouver un métier</a></td></tr></tbody></table>
+### <mark style="color:$primary;">Rejoindre Stryde RP</mark>
+Consulte le [guide de connexion](nous-rejoindre.md).
 
-## Avant de jouer
+### <mark style="color:$success;">Créer un projet RP</mark>
+Prépare une présentation de ton personnage ou de ton groupe et utilise les procédures officielles lorsqu'elles seront annoncées.
 
-1. Découvre le projet et les modalités d'accès.
-2. Consulte les règles et le lexique RP.
-3. Prépare une identité et une histoire pour ton personnage.
-4. Découvre les outils du serveur et rencontre les habitants.
+### <mark style="color:$info;">Trouver un emploi</mark>
+Découvre les [métiers et entreprises](../metiers/README.md).
 
-{% hint style="info" %}
-Privilégie les rencontres et les interactions plutôt que la recherche immédiate de richesse.
-{% endhint %}
+### <mark style="color:$warning;">Besoin d'aide ?</mark>
+Consulte les [pages d'assistance](../assistance/README.md).

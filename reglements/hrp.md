@@ -1,41 +1,40 @@
 ---
-description: Le cadre hors personnage.
 icon: shield-halved
-layout:
-  width: default
-  title:
-    visible: true
-  description:
-    visible: false
-  outline:
-    visible: true
-  pagination:
-    visible: true
 ---
 
 # Règlement HRP
 
-![RÈGLEMENT HRP](../.gitbook/assets/v3-hrp.svg)
-
 {% hint style="warning" %}
-**Projet à valider.** Cette page ne constitue pas encore le règlement définitif de Stryde RP.
+**Projet à valider par la direction.** Les dispositions spécifiques, seuils et sanctions ne sont pas définitifs.
 {% endhint %}
 
-## Respect de la communauté
+## Respect et intégrité
+<details>
+<summary>Respect des joueurs</summary>
 
-- Respecter les joueurs et les membres de l'équipe.
-- Distinguer un désaccord entre personnages d'un conflit entre joueurs.
-- En cas de problème, privilégier les canaux officiels d'assistance.
+Les attaques personnelles, discriminations et comportements de harcèlement n'ont pas leur place dans la communauté.
 
-## Intégrité du jeu
+</details>
 
-- Ne pas utiliser de triche, d'exploits ou de duplications.
-- Signaler les bugs plutôt que d'en tirer avantage.
+<details>
+<summary>Triche et exploits</summary>
 
-## Signalement et sanctions
+Ne profite pas de bugs, de duplications ou de modifications donnant un avantage. Signale les anomalies à l'équipe.
 
-Les procédures et sanctions définitives seront communiquées par l'équipe.
+</details>
 
-{% content-ref url="../assistance/staff.md" %}
-[Contacter le staff](../assistance/staff.md)
-{% endcontent-ref %}
+<details>
+<summary>Séparation RP / HRP</summary>
+
+Les informations et conflits extérieurs au personnage ne doivent pas être injectés dans une scène.
+
+</details>
+
+<details>
+<summary>Preuves et signalements</summary>
+
+Conserve le contexte complet d'un incident et transmets-le au staff via le canal prévu.
+
+</details>
+
+<table data-card-size="large" data-view="cards" data-full-width="true"><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="hrp/packs.md">Légitimité des packs</a></td></tr><tr><td><a href="hrp/tickets.md">Règlement des tickets</a></td></tr><tr><td><a href="hrp/sanctions.md">Sanctions</a></td></tr><tr><td><a href="hrp/discord.md">Discord</a></td></tr></tbody></table>

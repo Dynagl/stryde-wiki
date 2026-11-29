@@ -1,5 +1,9 @@
-# Support technique
+---
+icon: wrench
+---
 
-En cas de problème, note le message d'erreur, les circonstances et les étapes permettant de le reproduire. Une capture ou une courte vidéo peut faciliter le diagnostic.
+# Résolution de bugs
 
-Vérifie également la mise à jour de FiveM et les annonces officielles avant de solliciter l'assistance. Ne communique jamais ton mot de passe, tes clés ou tes jetons de connexion.
+<table data-card-size="large" data-view="cards" data-full-width="true"><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="technique/cache.md">Vider son cache FiveM</a></td></tr><tr><td><a href="technique/gta.md">Vérifier ses fichiers GTA</a></td></tr><tr><td><a href="technique/map.md">La carte ne charge pas</a></td></tr></tbody></table>
+
+[Contacter le staff](staff.md)
